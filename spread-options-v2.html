@@ -466,7 +466,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="frontHead">
     <div class="kicker">The Opening Pages</div>
     <h2>Before the story starts</h2>
-    <p class="sub">The first spread inside the cover &mdash; the blank flyleaf in front of it isn&rsquo;t carded. <b>Left is the legal page, right is the intro</b>, where Harlow says hello. Book 1 has both; ours aren&rsquo;t built yet, so Book 1&rsquo;s pages are carded here as the model. Building ours is the next job.</p>
+    <p class="sub">The first spread inside the cover &mdash; the wash page and blank flyleaf in front of it aren&rsquo;t carded. <b>Left is the legal page, right is the intro</b>, where Harlow says hello. Ours are in the book now as placeholders (Take 1 on each card); Book 1&rsquo;s finished pages are Take 2, the model for the real design.</p>
   </div>
   <main id="frontmatter"><div class="pgroup" id="pgroup-front"><h3 class="pgroup-h">Opening pages</h3></div></main>
 
@@ -480,7 +480,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="endHead">
     <div class="kicker">The End Pages</div>
     <h2>After the story ends</h2>
-    <p class="sub">The last spread of the book &mdash; the blank flyleaf behind it isn&rsquo;t carded. <b>Left is the author&rsquo;s note, right is the end picture.</b> Book 1 has both; ours aren&rsquo;t built yet, so Book 1&rsquo;s pages are carded here as the model. Building ours is the next job.</p>
+    <p class="sub">The last spread of the book &mdash; the wash page and blank flyleaf behind it aren&rsquo;t carded. <b>Left is the author&rsquo;s note, right is the end picture.</b> Ours are in the book now as placeholders (Take 1 on each card); Book 1&rsquo;s finished pages are Take 2, the model for the real design.</p>
   </div>
   <main id="endmatter"><div class="pgroup" id="pgroup-end"><h3 class="pgroup-h">End pages</h3></div></main>
 
@@ -866,17 +866,17 @@ var BOOKENDS = [
   { code: "CB", kind: "Covers", host: "pgroup-covers", takes: ["back-table.jpg", "back-mustang.jpg", "back-paws.jpg", "back-everypaw.jpg", "back-rounds.jpg", "back-snuggle.jpg"], name: "The Back Covers",
     cap: "<b>Take 1 &mdash; on the book now:</b> Tony in his star pajamas chin-scratching Harlow &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo; Pairs with Front 1. <b>Take 2:</b> Harlow at the crossroads sign, the Mustang behind &mdash; &ldquo;Two stops. A town full of kindness.&rdquo; Pairs with Front 2. <b>Take 3:</b> Harlow with Ginger and the kittens in the grass &mdash; &ldquo;Little paws can do big things.&rdquo; Pairs with Front 3. <b>Take 4:</b> sunset pasture, the tigers resting, ponies at the fence &mdash; &ldquo;Every paw deserves a home.&rdquo; Pairs with Front 4. <b>Take 5:</b> Ginger and the kittens at play on the rug &mdash; &ldquo;Come along on Harlow&rsquo;s rounds.&rdquo; Pairs with Front 5. <b>Take 6:</b> Cocoa and Shadow by the porch path &mdash; &ldquo;Welcome to The Snuggle Inn.&rdquo; Pairs with Front 6.",
     tag: "Back covers — click through" },
-  { code: "OP1", kind: "Opening", host: "pgroup-front", takes: ["op-legal.jpg"], name: "The Legal Page",
-    cap: "<b>Book 1&rsquo;s page, carded as the model &mdash; ours isn&rsquo;t built yet.</b> The left side of the opening spread: the copyright page, over the picture of Lois writing with Harlow asleep at her elbow. Our Helping Paws legal page belongs here.",
+  { code: "OP1", kind: "Opening", host: "pgroup-front", takes: ["op-legal-ours.jpg", "op-legal.jpg"], name: "The Legal Page",
+    cap: "<b>Take 1 is ours, in the book now (page 4)</b> &mdash; a clean placeholder on the warm wash, carrying the same copyright wording as Book 1&rsquo;s, until the real design. <b>Take 2 is Book 1&rsquo;s finished legal page</b> &mdash; the model: the copyright text over Lois writing, Harlow asleep at her elbow. The wash page before it (page 3) and the blank flyleaf (page 2) aren&rsquo;t carded.",
     tag: "Opening — legal page (left)" },
-  { code: "OP2", kind: "Opening", host: "pgroup-front", takes: ["op-intro.jpg"], name: "The Intro Page",
-    cap: "<b>Book 1&rsquo;s page, carded as the model &mdash; ours isn&rsquo;t built yet.</b> The right side of the opening spread: the title with Harlow peeking in, and her own hello &mdash; &ldquo;Come on &mdash; I&rsquo;ll show you.&rdquo; Our intro page belongs here, Harlow welcoming readers into Helping Paws.",
+  { code: "OP2", kind: "Opening", host: "pgroup-front", takes: ["op-intro-ours.jpg", "op-intro.jpg"], name: "The Intro Page",
+    cap: "<b>Take 1 is ours, in the book now (page 5)</b> &mdash; a placeholder: the title in red over the wash, with a short hello from Harlow, until the real design. <b>Take 2 is Book 1&rsquo;s finished intro page</b> &mdash; the model: the title with Harlow peeking in, and her own hello &mdash; &ldquo;Come on &mdash; I&rsquo;ll show you.&rdquo;",
     tag: "Opening — intro page (right)" },
-  { code: "EN1", kind: "End", host: "pgroup-end", takes: ["en-note.jpg"], name: "The Author&rsquo;s Note",
-    cap: "<b>Book 1&rsquo;s page, carded as the model &mdash; ours isn&rsquo;t built yet.</b> The left side of the end spread: Lois&rsquo;s note of thanks, over the picture of her reading to Jonny with Harlow listening. A Helping Paws note is Lois&rsquo;s to write.",
+  { code: "EN1", kind: "End", host: "pgroup-end", takes: ["en-note-ours.jpg", "en-note.jpg"], name: "The Author&rsquo;s Note",
+    cap: "<b>Take 1 is ours, in the book now (page 36)</b> &mdash; the heading is set, with a placeholder line where the note will go; the Helping Paws note itself is Lois&rsquo;s to write. <b>Take 2 is Book 1&rsquo;s finished note page</b> &mdash; the model: her note of thanks over the picture of her reading to Jonny with Harlow listening.",
     tag: "End — author&rsquo;s note (left)" },
-  { code: "EN2", kind: "End", host: "pgroup-end", takes: ["en-endimage.jpg"], name: "The End Picture",
-    cap: "<b>Book 1&rsquo;s page, carded as the model &mdash; ours isn&rsquo;t built yet.</b> The right side of the end spread: one small quiet picture to close the book &mdash; Book 1 uses the little mouse with his cheese on a wash page. Our end picture belongs here.",
+  { code: "EN2", kind: "End", host: "pgroup-end", takes: ["en-image-ours.jpg", "en-endimage.jpg"], name: "The End Picture",
+    cap: "<b>Take 1 is ours, in the book now (page 37)</b> &mdash; a placeholder: the warm wash with one small paw print low on the right. <b>Take 2 is Book 1&rsquo;s finished end picture</b> &mdash; the model: the little mouse with his cheese on a wash page. After this spread the book closes with a wash page and a blank flyleaf before the back cover &mdash; neither is carded.",
     tag: "End — end picture (right)" }];
 var FLAT = SPREADS.concat(PLACES, [BG], BOOKENDS);
 var placesMain = document.getElementById("places");
