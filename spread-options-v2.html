@@ -81,7 +81,7 @@
   .spread.wide .page{width:100%;}
   .cap{color:var(--muted); font-size:15px; line-height:1.5; margin-top:12px;}
   .cap b{color:var(--ink);}
-  .card > .tag{margin-top:10px;}
+  .card > .tag{margin-top:10px; max-width:100%; box-sizing:border-box; white-space:normal; line-height:1.4;}
   .tag{
     display:inline-block; font-size:12px; font-weight:700; letter-spacing:.05em;
     color:#171512; background:#e8b34b; border-radius:10px; padding:6px 11px;
@@ -463,7 +463,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="frontHead">
     <div class="kicker">The Opening Pages</div>
     <h2>Before the story starts</h2>
-    <p class="sub">The pages a reader meets first. Ours today are only a blank flyleaf and a plain title page. Book 1 opens with a <b>peek spread</b> &mdash; the copyright page on the left, Harlow&rsquo;s own hello on the right &mdash; and that spread is carded here from Book 1 so the gap is easy to see. Building ours is the next job.</p>
+    <p class="sub">The pages a reader meets first. Ours today are only a blank flyleaf and a plain title page. Book 1 opens with a <b>peek spread</b> &mdash; the copyright page on the left, Harlow&rsquo;s own hello on the right &mdash; Ours was never built &mdash; building it is the next job.</p>
   </div>
   <main id="frontmatter"><div class="pgroup" id="pgroup-front"><h3 class="pgroup-h">Opening pages</h3></div></main>
 
@@ -859,22 +859,19 @@ var SPREADS = [
 var BOOKENDS = [
   { code: "CV", kind: "Cover", host: "pgroup-covers", takes: ["cov-table.jpg", "cov-mustang.jpg", "cov-paws.jpg", "cov-everypaw.jpg", "cov-rounds.jpg", "cov-snuggle.jpg"], name: "The Cover Pairs",
     cap: "<b>Take 1 is the pair on the book now &mdash; A Place at the Table:</b> Lois and Harlow at the Hope Shelter table, Jon serving behind; on the back, Tony&rsquo;s chin scratch &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo; <b>Take 2 &mdash; The Mustang:</b> Lois at the wheel, Harlow beside her; the crossroads sign on the back. <b>Take 3 &mdash; The Tigers:</b> Harlow between the two retired circus tigers; Ginger and her kittens on the back. <b>Take 4 &mdash; Every Paw:</b> Harlow with the puppies on the porch (drawn as beagles, before the Cockapoos); tigers and ponies at sunset on the back. <b>Take 5 &mdash; Harlow&rsquo;s Rounds:</b> the Inn rug strut, Howard and Ginger&rsquo;s basket behind; Ginger&rsquo;s family on the back. <b>Take 6 &mdash; The Snuggle Inn:</b> Harlow before the Inn, the puppies on the steps; Cocoa and Shadow in the daisies on the back.",
-    tag: "Cover pairs — front (left) + back (right)" },
+    tag: "Cover pairs — front + back" },
   { code: "OP1", kind: "Front", host: "pgroup-front", takes: ["fm-flyleaf.jpg"], name: "The Flyleaf",
     cap: "<b>Opening page 1 — in the book now.</b> A plain blank page. Book 1&rsquo;s flyleaf is a soft watercolor wash; ours was never designed &mdash; it&rsquo;s just white.",
-    tag: "Opening page — the page inside the front cover" },
+    tag: "Opening page — flyleaf" },
   { code: "OP2", kind: "Front", host: "pgroup-front", takes: ["fm-title.jpg"], name: "The Title Page",
     cap: "<b>Opening page 2 — in the book now.</b> A plain typeset title page. Serviceable, but plain next to Book 1&rsquo;s illustrated peek page.",
     tag: "Opening page — title page" },
-  { code: "OP3", kind: "Front", host: "pgroup-front", takes: ["fm-peek.jpg"], name: "The Peek Spread — Book 1&rsquo;s",
-    cap: "<b>Not in this book yet.</b> Book 1&rsquo;s peek spread: left, the copyright page over Lois writing, Harlow asleep at her elbow; right, the title with Harlow peeking in &mdash; &ldquo;Come on &mdash; I&rsquo;ll show you.&rdquo; Ours needs a legal page and a Helping Paws hello from Harlow.",
-    tag: "Opening spread — Book 1 reference, not built for this book" },
   { code: "EN1", kind: "End", host: "pgroup-end", takes: ["end-spread.jpg"], name: "The End Spread — Book 1&rsquo;s",
     cap: "<b>Not in this book yet.</b> Book 1&rsquo;s close: left, Lois&rsquo;s note of thanks to Harlow and Jon, over the picture of her reading to Jonny with Harlow listening; right, the little mouse with his cheese on a quiet wash page. A Helping Paws note is Lois&rsquo;s to write.",
-    tag: "End spread — Book 1 reference, not built for this book" },
+    tag: "End spread — Book 1 reference" },
   { code: "EN2", kind: "End", host: "pgroup-end", takes: ["end-flyleaf.jpg"], name: "The Closing Flyleaf",
     cap: "<b>In the book now.</b> After the last spread the book closes on this same blank white page, twice over, before the back cover.",
-    tag: "End page — the page inside the back cover" }
+    tag: "End page — closing flyleaf" }
 ];
 var FLAT = SPREADS.concat(PLACES, [BG], BOOKENDS);
 var placesMain = document.getElementById("places");
