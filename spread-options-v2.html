@@ -456,7 +456,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="coversHead">
     <div class="kicker">Front &amp; Back Covers</div>
     <h2>The covers</h2>
-    <p class="sub">Every cover pair made for this book &mdash; front on the left, back on the right. <b>Pair 1 is the one on the book now.</b> The rest are the alternates, gathered here so they can be compared in one place.</p>
+    <p class="sub">All six cover pairs on one card &mdash; front on the left, back on the right, step through them with the arrows. <b>Take 1 is the pair on the book now.</b> The rest are the alternates.</p>
   </div>
   <main id="covers"><div class="pgroup pgroup-spreads" id="pgroup-covers"><h3 class="pgroup-h">Cover pairs</h3></div></main>
 
@@ -857,24 +857,9 @@ var SPREADS = [
 
 /* ---------- Places + Background cards ---------- */
 var BOOKENDS = [
-  { code: "CV1", kind: "Cover", host: "pgroup-covers", takes: ["cov-table.jpg"], name: "A Place at the Table",
-    cap: "<b>Cover pair 1 — on the book now.</b> Front: Lois and Harlow at the Hope Shelter table, Jon serving behind them. Back: Tony in his fuzzy pajamas giving Harlow a chin scratch &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
-  { code: "CV2", kind: "Cover", host: "pgroup-covers", takes: ["cov-mustang.jpg"], name: "The Mustang",
-    cap: "<b>Cover pair 2.</b> Front: Lois at the wheel of the &rsquo;65 Mustang, Harlow riding beside her. Back: Harlow at the crossroads sign &mdash; one way to The Snuggle Inn, one way to the Community Hope Shelter. &ldquo;Two stops. A town full of kindness.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
-  { code: "CV3", kind: "Cover", host: "pgroup-covers", takes: ["cov-paws.jpg"], name: "The Tigers",
-    cap: "<b>Cover pair 3.</b> Front: Harlow seated between the two retired circus tigers at the Inn. Back: Ginger with her five kittens. &ldquo;Little paws can do big things.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
-  { code: "CV4", kind: "Cover", host: "pgroup-covers", takes: ["cov-everypaw.jpg"], name: "Every Paw",
-    cap: "<b>Cover pair 4.</b> Front: Harlow on the porch with the two puppies &mdash; drawn here as beagles, before Hattie and Oreo became Cockapoos. Back: the tigers and the ponies at sunset. &ldquo;Every paw deserves a home.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
-  { code: "CV5", kind: "Cover", host: "pgroup-covers", takes: ["cov-rounds.jpg"], name: "Harlow&rsquo;s Rounds",
-    cap: "<b>Cover pair 5.</b> Front: Harlow strutting across the Inn rug, Howard on his cushion and Ginger&rsquo;s basket behind him. Back: Ginger and the kittens on the rug. &ldquo;Come along on Harlow&rsquo;s rounds.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
-  { code: "CV6", kind: "Cover", host: "pgroup-covers", takes: ["cov-snuggle.jpg"], name: "The Snuggle Inn",
-    cap: "<b>Cover pair 6.</b> Front: Harlow before the Inn, the puppies on the steps. Back: Cocoa and Shadow among the daisies. &ldquo;Welcome to The Snuggle Inn.&rdquo;",
-    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV", kind: "Cover", host: "pgroup-covers", takes: ["cov-table.jpg", "cov-mustang.jpg", "cov-paws.jpg", "cov-everypaw.jpg", "cov-rounds.jpg", "cov-snuggle.jpg"], name: "The Cover Pairs",
+    cap: "<b>Take 1 is the pair on the book now &mdash; A Place at the Table:</b> Lois and Harlow at the Hope Shelter table, Jon serving behind; on the back, Tony&rsquo;s chin scratch &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo; <b>Take 2 &mdash; The Mustang:</b> Lois at the wheel, Harlow beside her; the crossroads sign on the back. <b>Take 3 &mdash; The Tigers:</b> Harlow between the two retired circus tigers; Ginger and her kittens on the back. <b>Take 4 &mdash; Every Paw:</b> Harlow with the puppies on the porch (drawn as beagles, before the Cockapoos); tigers and ponies at sunset on the back. <b>Take 5 &mdash; Harlow&rsquo;s Rounds:</b> the Inn rug strut, Howard and Ginger&rsquo;s basket behind; Ginger&rsquo;s family on the back. <b>Take 6 &mdash; The Snuggle Inn:</b> Harlow before the Inn, the puppies on the steps; Cocoa and Shadow in the daisies on the back.",
+    tag: "Cover pairs — front (left) + back (right)" },
   { code: "OP1", kind: "Front", host: "pgroup-front", takes: ["fm-flyleaf.jpg"], name: "The Flyleaf",
     cap: "<b>Opening page 1 — in the book now.</b> A plain blank page. Book 1&rsquo;s flyleaf is a soft watercolor wash; ours was never designed &mdash; it&rsquo;s just white.",
     tag: "Opening page — the page inside the front cover" },
