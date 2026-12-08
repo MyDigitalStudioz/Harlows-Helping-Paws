@@ -473,7 +473,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="spreadsHead">
     <div class="kicker">The Spreads</div>
     <h2>The book, page by page</h2>
-    <p class="sub">Our finished spreads, in story order, as they come together. Each card steps through its versions &mdash; <b>Take 1 is the current one</b>, the version in Our Spreads; Lois&rsquo;s draft for each spread is in her Draft Artwork deck below. Tap a spread to see it big &mdash; the seam guide in the big view marks the center fold.</p>
+    <p class="sub">Our finished spreads, in story order, as they come together. Each card steps through its versions &mdash; <b>Take 1 is the current one</b>, the version in Our Spreads; Lois&rsquo;s draft for each spread is in her Draft Artwork deck below. Tap a spread to see it big &mdash; and turn on the seam guide to see the amber band that marks the center fold on every spread.</p>
   </div>
   <main id="spreads"><div class="pgroup pgroup-spreads" id="pgroup-spreads"><h3 class="pgroup-h">Story spreads</h3></div></main>
 
@@ -571,7 +571,7 @@ html{scrollbar-color:#4d4d4d #101010}
     </div>
   </div>
   <div class="setrow">
-    <div class="lab"><b>Seam guide</b><span>The amber band down the middle in the big view &mdash; the fold, where the pages of a spread would meet.</span></div>
+    <div class="lab"><b>Seam guide</b><span>The amber band down the middle of every spread &mdash; the fold, where the pages of a spread would meet.</span></div>
     <div class="seg" role="group" aria-label="Seam guide">
       <button data-set="seam" data-val="off" aria-pressed="true">Off</button>
       <button data-set="seam" data-val="on" aria-pressed="false">On</button>
@@ -775,7 +775,7 @@ function buildPlate(p, withGuides, inLb) {
   pg.appendChild(im);
   if (withGuides) pg.appendChild(luluOverlay());
   sp.appendChild(pg);
-  if (withGuides && inLb) sp.appendChild(seamOverlay());
+  if (withGuides) sp.appendChild(seamOverlay());
   return sp;
 }
 
