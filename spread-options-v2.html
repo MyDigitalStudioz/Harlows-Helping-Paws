@@ -459,7 +459,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="coversHead">
     <div class="kicker">Front &amp; Back Covers</div>
     <h2>The covers</h2>
-    <p class="sub">All six cover pairs on one card &mdash; front on the left, back on the right, step through them with the arrows. <b>Take 1 is the pair on the book now.</b> The rest are the alternates.</p>
+    <p class="sub">Fronts and backs on their own cards, each one click-through. <b>Take 1 on each card is the cover on the book now.</b> The takes pair up by number &mdash; Front 1 was designed with Back 1, and so on; the captions say which is which.</p>
   </div>
   <main id="covers"><div class="pgroup pgroup-spreads" id="pgroup-covers"><h3 class="pgroup-h">Cover pairs</h3></div></main>
 
@@ -860,9 +860,12 @@ var SPREADS = [
 
 /* ---------- Places + Background cards ---------- */
 var BOOKENDS = [
-  { code: "CV", kind: "Cover", host: "pgroup-covers", takes: ["cov-table.jpg", "cov-mustang.jpg", "cov-paws.jpg", "cov-everypaw.jpg", "cov-rounds.jpg", "cov-snuggle.jpg"], name: "The Cover Pairs",
-    cap: "<b>Take 1 is the pair on the book now &mdash; A Place at the Table:</b> Lois and Harlow at the Hope Shelter table, Jon serving behind; on the back, Tony&rsquo;s chin scratch &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo; <b>Take 2 &mdash; The Mustang:</b> Lois at the wheel, Harlow beside her; the crossroads sign on the back. <b>Take 3 &mdash; The Tigers:</b> Harlow between the two retired circus tigers; Ginger and her kittens on the back. <b>Take 4 &mdash; Every Paw:</b> Harlow with the puppies on the porch (drawn as beagles, before the Cockapoos); tigers and ponies at sunset on the back. <b>Take 5 &mdash; Harlow&rsquo;s Rounds:</b> the Inn rug strut, Howard and Ginger&rsquo;s basket behind; Ginger&rsquo;s family on the back. <b>Take 6 &mdash; The Snuggle Inn:</b> Harlow before the Inn, the puppies on the steps; Cocoa and Shadow in the daisies on the back.",
-    tag: "Cover pairs — front + back" },
+  { code: "CF", kind: "Covers", host: "pgroup-covers", takes: ["front-table.jpg", "front-mustang.jpg", "front-paws.jpg", "front-everypaw.jpg", "front-rounds.jpg", "front-snuggle.jpg"], name: "The Front Covers",
+    cap: "<b>Take 1 &mdash; A Place at the Table, on the book now:</b> Lois and Harlow at the shelter table, Jon serving behind. Pairs with Back 1. <b>Take 2 &mdash; The Mustang:</b> Lois driving the &rsquo;65 down Main Street, Harlow riding along. Pairs with Back 2. <b>Take 3 &mdash; The Tigers:</b> Harlow between the two tigers at the Inn. Pairs with Back 3. <b>Take 4 &mdash; Every Paw:</b> Harlow with the puppies at the door &mdash; drawn as beagles, before the Cockapoo redraw. Pairs with Back 4. <b>Take 5 &mdash; Harlow&rsquo;s Rounds:</b> Harlow strutting the Inn rug, tail high. Pairs with Back 5. <b>Take 6 &mdash; The Snuggle Inn:</b> Harlow before the Inn door, the puppies on the steps. Pairs with Back 6.",
+    tag: "Front covers — click through" },
+  { code: "CB", kind: "Covers", host: "pgroup-covers", takes: ["back-table.jpg", "back-mustang.jpg", "back-paws.jpg", "back-everypaw.jpg", "back-rounds.jpg", "back-snuggle.jpg"], name: "The Back Covers",
+    cap: "<b>Take 1 &mdash; on the book now:</b> Tony in his star pajamas chin-scratching Harlow &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo; Pairs with Front 1. <b>Take 2:</b> Harlow at the crossroads sign, the Mustang behind &mdash; &ldquo;Two stops. A town full of kindness.&rdquo; Pairs with Front 2. <b>Take 3:</b> Harlow with Ginger and the kittens in the grass &mdash; &ldquo;Little paws can do big things.&rdquo; Pairs with Front 3. <b>Take 4:</b> sunset pasture, the tigers resting, ponies at the fence &mdash; &ldquo;Every paw deserves a home.&rdquo; Pairs with Front 4. <b>Take 5:</b> Ginger and the kittens at play on the rug &mdash; &ldquo;Come along on Harlow&rsquo;s rounds.&rdquo; Pairs with Front 5. <b>Take 6:</b> Cocoa and Shadow by the porch path &mdash; &ldquo;Welcome to The Snuggle Inn.&rdquo; Pairs with Front 6.",
+    tag: "Back covers — click through" },
   { code: "OP1", kind: "Opening", host: "pgroup-front", takes: ["op-legal.jpg"], name: "The Legal Page",
     cap: "<b>Book 1&rsquo;s page, carded as the model &mdash; ours isn&rsquo;t built yet.</b> The left side of the opening spread: the copyright page, over the picture of Lois writing with Harlow asleep at her elbow. Our Helping Paws legal page belongs here.",
     tag: "Opening — legal page (left)" },
