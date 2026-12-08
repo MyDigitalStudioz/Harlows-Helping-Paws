@@ -451,7 +451,21 @@ html{scrollbar-color:#4d4d4d #101010}
     <p class="sub">Everything in one place for spread-making &mdash; the finished spreads first, then all twelve places and the whole cast. It&rsquo;s all mockup and it&rsquo;ll all change; that&rsquo;s what this page is for. Tap a spread or a place to see it big. Tap a cast card to turn it over.</p>
   </header>
 
-  <p class="hint">Looking for the covers? They&rsquo;re not spread options &mdash; they live in <a href="index.html#covers">The Covers section</a> on the project page.</p>
+  <p class="hint">New on this page: the cover pairs, the opening pages, and the end pages now live here too &mdash; the whole book, front to back, in one review.</p>
+
+  <div class="sechead" id="coversHead">
+    <div class="kicker">Front &amp; Back Covers</div>
+    <h2>The covers</h2>
+    <p class="sub">Every cover pair made for this book &mdash; front on the left, back on the right. <b>Pair 1 is the one on the book now.</b> The rest are the alternates, gathered here so they can be compared in one place.</p>
+  </div>
+  <main id="covers"><div class="pgroup pgroup-spreads" id="pgroup-covers"><h3 class="pgroup-h">Cover pairs</h3></div></main>
+
+  <div class="sechead" id="frontHead">
+    <div class="kicker">The Opening Pages</div>
+    <h2>Before the story starts</h2>
+    <p class="sub">The pages a reader meets first. Ours today are only a blank flyleaf and a plain title page. Book 1 opens with a <b>peek spread</b> &mdash; the copyright page on the left, Harlow&rsquo;s own hello on the right &mdash; and that spread is carded here from Book 1 so the gap is easy to see. Building ours is the next job.</p>
+  </div>
+  <main id="frontmatter"><div class="pgroup" id="pgroup-front"><h3 class="pgroup-h">Opening pages</h3></div></main>
 
   <div class="sechead" id="spreadsHead">
     <div class="kicker">The Spreads</div>
@@ -459,6 +473,13 @@ html{scrollbar-color:#4d4d4d #101010}
     <p class="sub">Our finished spreads, in story order, as they come together. Each card steps through its versions &mdash; <b>Take 1 is the current one</b>, the version in Our Spreads; Lois&rsquo;s draft for each spread is in her Draft Artwork deck below. Tap a spread to see it big &mdash; the seam guide in the big view marks the center fold.</p>
   </div>
   <main id="spreads"><div class="pgroup pgroup-spreads" id="pgroup-spreads"><h3 class="pgroup-h">Story spreads</h3></div></main>
+
+  <div class="sechead" id="endHead">
+    <div class="kicker">The End Pages</div>
+    <h2>After the story ends</h2>
+    <p class="sub">Book 1 closes with a thank-you note from the author on the left and a small end picture on the right, then a flyleaf before the back cover. Ours isn&rsquo;t built yet &mdash; the book currently ends on two blank flyleaves. Book 1&rsquo;s closing spread is carded here as the model.</p>
+  </div>
+  <main id="endmatter"><div class="pgroup" id="pgroup-end"><h3 class="pgroup-h">End pages</h3></div></main>
 
   <div class="sechead" id="placesHead">
     <div class="kicker">The Places</div>
@@ -525,7 +546,10 @@ html{scrollbar-color:#4d4d4d #101010}
   </nav>
   <div class="dsec">On this page</div>
   <nav>
+    <a class="dlink dnav" href="#coversHead">The Covers</a>
+    <a class="dlink dnav" href="#frontHead">The Opening Pages</a>
     <a class="dlink dnav" href="#spreadsHead">The Spreads</a>
+    <a class="dlink dnav" href="#endHead">The End Pages</a>
     <a class="dlink dnav" href="#placesHead">The Places</a>
     <a class="dlink dnav" href="#pgroup-env">Environments</a>
     <a class="dlink dnav" href="#pgroup-rooms">Rooms</a>
@@ -832,7 +856,42 @@ var SPREADS = [
 ];
 
 /* ---------- Places + Background cards ---------- */
-var FLAT = SPREADS.concat(PLACES, [BG]);
+var BOOKENDS = [
+  { code: "CV1", kind: "Cover", host: "pgroup-covers", takes: ["cov-table.jpg"], name: "A Place at the Table",
+    cap: "<b>Cover pair 1 — on the book now.</b> Front: Lois and Harlow at the Hope Shelter table, Jon serving behind them. Back: Tony in his fuzzy pajamas giving Harlow a chin scratch &mdash; &ldquo;There&rsquo;s always room for kindness.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV2", kind: "Cover", host: "pgroup-covers", takes: ["cov-mustang.jpg"], name: "The Mustang",
+    cap: "<b>Cover pair 2.</b> Front: Lois at the wheel of the &rsquo;65 Mustang, Harlow riding beside her. Back: Harlow at the crossroads sign &mdash; one way to The Snuggle Inn, one way to the Community Hope Shelter. &ldquo;Two stops. A town full of kindness.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV3", kind: "Cover", host: "pgroup-covers", takes: ["cov-paws.jpg"], name: "The Tigers",
+    cap: "<b>Cover pair 3.</b> Front: Harlow seated between the two retired circus tigers at the Inn. Back: Ginger with her five kittens. &ldquo;Little paws can do big things.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV4", kind: "Cover", host: "pgroup-covers", takes: ["cov-everypaw.jpg"], name: "Every Paw",
+    cap: "<b>Cover pair 4.</b> Front: Harlow on the porch with the two puppies &mdash; drawn here as beagles, before Hattie and Oreo became Cockapoos. Back: the tigers and the ponies at sunset. &ldquo;Every paw deserves a home.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV5", kind: "Cover", host: "pgroup-covers", takes: ["cov-rounds.jpg"], name: "Harlow&rsquo;s Rounds",
+    cap: "<b>Cover pair 5.</b> Front: Harlow strutting across the Inn rug, Howard on his cushion and Ginger&rsquo;s basket behind him. Back: Ginger and the kittens on the rug. &ldquo;Come along on Harlow&rsquo;s rounds.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "CV6", kind: "Cover", host: "pgroup-covers", takes: ["cov-snuggle.jpg"], name: "The Snuggle Inn",
+    cap: "<b>Cover pair 6.</b> Front: Harlow before the Inn, the puppies on the steps. Back: Cocoa and Shadow among the daisies. &ldquo;Welcome to The Snuggle Inn.&rdquo;",
+    tag: "Cover pair — front (left) + back (right)" },
+  { code: "OP1", kind: "Front", host: "pgroup-front", takes: ["fm-flyleaf.jpg"], name: "The Flyleaf",
+    cap: "<b>Opening page 1 — in the book now.</b> A plain blank page. Book 1&rsquo;s flyleaf is a soft watercolor wash; ours was never designed &mdash; it&rsquo;s just white.",
+    tag: "Opening page — the page inside the front cover" },
+  { code: "OP2", kind: "Front", host: "pgroup-front", takes: ["fm-title.jpg"], name: "The Title Page",
+    cap: "<b>Opening page 2 — in the book now.</b> A plain typeset title page. Serviceable, but plain next to Book 1&rsquo;s illustrated peek page.",
+    tag: "Opening page — title page" },
+  { code: "OP3", kind: "Front", host: "pgroup-front", takes: ["fm-peek.jpg"], name: "The Peek Spread — Book 1&rsquo;s",
+    cap: "<b>Not in this book yet.</b> Book 1&rsquo;s peek spread: left, the copyright page over Lois writing, Harlow asleep at her elbow; right, the title with Harlow peeking in &mdash; &ldquo;Come on &mdash; I&rsquo;ll show you.&rdquo; Ours needs a legal page and a Helping Paws hello from Harlow.",
+    tag: "Opening spread — Book 1 reference, not built for this book" },
+  { code: "EN1", kind: "End", host: "pgroup-end", takes: ["end-spread.jpg"], name: "The End Spread — Book 1&rsquo;s",
+    cap: "<b>Not in this book yet.</b> Book 1&rsquo;s close: left, Lois&rsquo;s note of thanks to Harlow and Jon, over the picture of her reading to Jonny with Harlow listening; right, the little mouse with his cheese on a quiet wash page. A Helping Paws note is Lois&rsquo;s to write.",
+    tag: "End spread — Book 1 reference, not built for this book" },
+  { code: "EN2", kind: "End", host: "pgroup-end", takes: ["end-flyleaf.jpg"], name: "The Closing Flyleaf",
+    cap: "<b>In the book now.</b> After the last spread the book closes on this same blank white page, twice over, before the back cover.",
+    tag: "End page — the page inside the back cover" }
+];
+var FLAT = SPREADS.concat(PLACES, [BG], BOOKENDS);
 var placesMain = document.getElementById("places");
 var bgWrap = document.getElementById("bgWrap");
 function placeGroup(cls, label) {
@@ -861,7 +920,8 @@ FLAT.forEach(function (p, i) {
   card.appendChild(h); card.appendChild(sp);
   if (p.takes && p.takes.length > 1) card.appendChild(takeSwitcher(p, sp.querySelector("img")));
   card.appendChild(cap); card.appendChild(tag);
-  var host = p.kind === "Spread" ? document.getElementById("pgroup-spreads")
+  var host = p.host ? document.getElementById(p.host)
+    : p.kind === "Spread" ? document.getElementById("pgroup-spreads")
     : (i < SPREADS.length + PLACES.length ? (p.kind === "Room" ? roomGroup : envGroup) : bgWrap);
   host.appendChild(card);
 });
