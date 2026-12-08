@@ -477,7 +477,7 @@ html{scrollbar-color:#4d4d4d #101010}
   <div class="sechead" id="endHead">
     <div class="kicker">The End Pages</div>
     <h2>After the story ends</h2>
-    <p class="sub">Book 1 closes with a thank-you note from the author on the left and a small end picture on the right, then a flyleaf before the back cover. Ours isn&rsquo;t built yet &mdash; the book currently ends on two blank flyleaves. Book 1&rsquo;s closing spread is carded here as the model.</p>
+    <p class="sub">Book 1 closes with a thank-you note from the author on the left and a small end picture on the right, then a flyleaf before the back cover. Ours isn&rsquo;t built yet &mdash; the book currently ends on two blank flyleaves. On the card below, <b>Take 1</b> is Book 1&rsquo;s closing spread &mdash; the model for ours &mdash; and <b>Take 2</b> is our closing flyleaf as it stands.</p>
   </div>
   <main id="endmatter"><div class="pgroup" id="pgroup-end"><h3 class="pgroup-h">End pages</h3></div></main>
 
@@ -866,13 +866,9 @@ var BOOKENDS = [
   { code: "OP2", kind: "Front", host: "pgroup-front", takes: ["fm-title.jpg"], name: "The Title Page",
     cap: "<b>Opening page 2 — in the book now.</b> A plain typeset title page. Serviceable, but plain next to Book 1&rsquo;s illustrated peek page.",
     tag: "Opening page — title page" },
-  { code: "EN1", kind: "End", host: "pgroup-end", takes: ["end-spread.jpg"], name: "The End Spread — Book 1&rsquo;s",
-    cap: "<b>Not in this book yet.</b> Book 1&rsquo;s close: left, Lois&rsquo;s note of thanks to Harlow and Jon, over the picture of her reading to Jonny with Harlow listening; right, the little mouse with his cheese on a quiet wash page. A Helping Paws note is Lois&rsquo;s to write.",
-    tag: "End spread — Book 1 reference" },
-  { code: "EN2", kind: "End", host: "pgroup-end", takes: ["end-flyleaf.jpg"], name: "The Closing Flyleaf",
-    cap: "<b>In the book now.</b> After the last spread the book closes on this same blank white page, twice over, before the back cover.",
-    tag: "End page — closing flyleaf" }
-];
+  { code: "EN", kind: "End", host: "pgroup-end", takes: ["end-spread.jpg", "end-flyleaf.jpg"], name: "The End Pages",
+    cap: "<b>Take 1 &mdash; the end spread Book 1 has and ours doesn&rsquo;t yet:</b> Lois&rsquo;s note of thanks to Harlow and Jon on the left, over the picture of her reading to Jonny with Harlow listening; the little mouse with his cheese on the right. A Helping Paws note is Lois&rsquo;s to write. <b>Take 2 &mdash; our closing flyleaf, in the book now:</b> after the last spread the book closes on this blank white page, twice over, before the back cover.",
+    tag: "End pages — click through" }];
 var FLAT = SPREADS.concat(PLACES, [BG], BOOKENDS);
 var placesMain = document.getElementById("places");
 var bgWrap = document.getElementById("bgWrap");
